@@ -1,5 +1,5 @@
 ### Quick links
-* [Plunker demo]https://embed.plnkr.co/Ru0Pl0rAWiyfHgfy9LtZ/)
+* [Plunker demo](https://embed.plnkr.co/Ru0Pl0rAWiyfHgfy9LtZ/)
 * [npmjs](https://www.npmjs.com/package/angular-file-dropzone)
 
 ### API Reference
